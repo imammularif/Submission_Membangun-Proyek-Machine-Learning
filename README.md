@@ -1,44 +1,59 @@
 # 🤖 Machine Learning Project
 
-Repository ini berisi rangkuman pembelajaran dan implementasi **Machine Learning workflow**, serta studi kasus dan eksperimen model.
+Repository ini berisi implementasi **Machine Learning workflow** serta beberapa studi kasus seperti *Flood Prediction* dan *Clustering*.
+
+Project ini menunjukkan kemampuan dalam membangun pipeline Machine Learning secara end-to-end, mulai dari data preparation hingga evaluasi model.
+
+---
+
+## 🎯 Key Focus
+- End-to-end Machine Learning workflow  
+- Data preprocessing & feature engineering  
+- Model building & evaluation  
+- Problem solving berbasis data  
 
 ---
 
 ## 🔄 Machine Learning Workflow
 
-Tahapan umum dalam membangun model Machine Learning:
+Tahapan utama dalam pengembangan model Machine Learning:
 
 1. **Data Collection**  
    Mengumpulkan dataset dari berbagai sumber (dataset publik / internal)
 
 2. **Data Loading**  
-   Memuat data ke dalam environment (Pandas, NumPy)
+   Memuat data menggunakan Python (Pandas, NumPy)
 
 3. **Data Cleaning & Transformation**  
-   - Menangani missing values  
+   - Handling missing values  
    - Encoding data kategorikal  
-   - Normalisasi / scaling  
+   - Feature scaling (normalization/standardization)  
 
 4. **Exploratory Data Analysis (EDA)**  
    - Analisis distribusi data  
    - Korelasi antar fitur  
-   - Visualisasi (matplotlib / seaborn)  
+   - Visualisasi data  
 
 5. **Feature Engineering**  
-   Membuat atau memilih fitur yang relevan untuk meningkatkan performa model  
+   - Feature selection  
+   - Feature creation  
+   - Improving data representation  
 
 6. **Data Splitting**  
-   Membagi data menjadi:
    - Training set  
    - Testing set  
 
 7. **Model Training & Evaluation**  
-   - Melatih model ML  
-   - Evaluasi menggunakan metrik (accuracy, precision, recall, dll)  
+   - Training model Machine Learning  
+   - Evaluasi dengan metrik:
+     - Accuracy  
+     - Precision  
+     - Recall  
+     - F1-score  
 
-8. **Deployment & Monitoring**  
-   - Deploy model  
-   - Monitoring performa model di production  
+8. **Deployment & Monitoring** *(optional stage)*  
+   - Model deployment  
+   - Monitoring performa model  
 
 ---
 
@@ -46,27 +61,27 @@ Tahapan umum dalam membangun model Machine Learning:
 
 Membangun model Machine Learning untuk memprediksi potensi banjir berdasarkan data lingkungan.
 
-**Tahapan:**
-- Data preprocessing  
+### 🔍 Approach
+- Data preprocessing & cleaning  
 - Feature selection  
 - Model training  
-- Evaluasi model  
+- Model evaluation  
 
-**Tujuan:**
+### 🎯 Objective
 Memberikan prediksi dini untuk membantu mitigasi risiko banjir.
 
 ---
 
-## 📊 Clustering
+## 📊 Clustering Analysis
 
-Implementasi algoritma clustering untuk mengelompokkan data tanpa label.
+Implementasi unsupervised learning untuk mengelompokkan data tanpa label.
 
-**Algoritma:**
+### ⚙️ Algorithms
 - K-Means  
-- (opsional: DBSCAN / Hierarchical)
+- (Optional: DBSCAN / Hierarchical Clustering)
 
-**Tujuan:**
-Menemukan pola atau segmentasi dalam data.
+### 🎯 Objective
+Mengidentifikasi pola dan segmentasi dalam data.
 
 ---
 
@@ -76,32 +91,32 @@ Teknik yang digunakan:
 - Feature selection  
 - Feature scaling  
 - Encoding  
-- Pembuatan fitur baru  
+- Feature creation  
 
-**Tujuan:**
-Meningkatkan performa model Machine Learning.
+### 🎯 Impact
+Meningkatkan performa dan akurasi model Machine Learning.
 
 ---
 
 ## ⚖️ Overfitting & Underfitting
 
-### 🔍 Deteksi
-- Performa tinggi di training, rendah di testing → **Overfitting**
-- Performa rendah di keduanya → **Underfitting**
+### 🔍 Detection
+- Overfitting → performa tinggi di training, rendah di testing  
+- Underfitting → performa rendah di keduanya  
 
-### 🛠️ Penanganan
+### 🛠️ Handling
 - Regularization  
 - Cross-validation  
-- Menambah data  
+- Menambah jumlah data  
 - Mengurangi kompleksitas model  
 
 ---
 
 ## 🎛️ Hyperparameter Tuning
 
-Optimasi parameter model untuk meningkatkan performa.
+Optimasi parameter model untuk mendapatkan performa terbaik.
 
-**Metode:**
+### ⚙️ Methods
 - Grid Search  
 - Random Search  
 
@@ -109,17 +124,17 @@ Optimasi parameter model untuk meningkatkan performa.
 
 ## 🚀 Final Project
 
-Project akhir sebagai implementasi end-to-end Machine Learning:
+Implementasi end-to-end Machine Learning:
 
 - Problem definition  
 - Data preprocessing  
 - Model building  
-- Evaluation  
+- Model evaluation  
 - Insight & recommendation  
 
 ---
 
-## 🛠️ Tools & Libraries
+## 🛠️ Tech Stack
 - Python  
 - Pandas  
 - NumPy  
@@ -128,6 +143,6 @@ Project akhir sebagai implementasi end-to-end Machine Learning:
 
 ---
 
-## 📌 Catatan
+## 📌 Notes
 
-Project ini merupakan bagian dari proses pembelajaran yang telah dikembangkan lebih lanjut untuk menunjukkan kemampuan dalam membangun solusi Machine Learning secara mandiri.
+Project ini merupakan pengembangan dari proses pembelajaran yang telah ditingkatkan untuk menunjukkan kemampuan dalam membangun solusi Machine Learning secara lebih mandiri dan terstruktur.
