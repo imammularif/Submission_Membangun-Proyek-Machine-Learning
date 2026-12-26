@@ -1,5 +1,14 @@
 # 🤖 Machine Learning Project
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/imammularif/NAMA-REPO/main/images/ml-banner.png" alt="Machine Learning Project - AI and Data Science" width="100%">
+</p>
+
+<p align="center">
+  <b>Build • Train • Evaluate • Deploy</b><br>
+  Better Models. Smarter Decisions.
+</p>
+
 Repository ini berisi implementasi **Machine Learning workflow** serta beberapa studi kasus seperti *Flood Prediction* dan *Clustering*.
 
 Project ini menunjukkan kemampuan dalam membangun pipeline Machine Learning secara end-to-end, mulai dari data preparation hingga evaluasi model.
