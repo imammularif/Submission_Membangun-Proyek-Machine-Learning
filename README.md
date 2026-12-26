@@ -1,7 +1,7 @@
 # 🤖 Machine Learning Project
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/imammularif/NAMA-REPO/main/images/ml-banner.png" alt="Machine Learning Project - AI and Data Science" width="100%">
+  <img src="https://raw.githubusercontent.com/imammularif/Submission_Membangun-Proyek-Machine-Learning/main/image/ml-banner.png" alt="Machine Learning Project - AI and Data Science" width="100%">
 </p>
 
 <p align="center">
